@@ -3,5 +3,10 @@ __pycache__/
 .env
 .venv/
 .pytest_cache/
+.vscode/
+
+# Ignore generated images, but keep the required entity distribution chart
 *.png
 *.jpg
+*.jpeg
+!entity_distribution.png
